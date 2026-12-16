@@ -5,6 +5,7 @@ An automated end-to-end data pipeline that collects foreign exchange rates and c
 ## Dashboard
 
 [View Live Streamlit Dashboard](https://asset-price-monitoring-pipeline-mawywxesuvtnfyd4xf2egz.streamlit.app/)
+![Asset Price Monitoring Dashboard](asset_price_dashboard.png)
 
 ## Tech Stack
 
